@@ -42,7 +42,7 @@ def main():
     running = True
 
     title = "Password Generator\n---------------------" 
-    start_options = "Generate By Length (l)\nGenerate By Characters (c)\nQuit (q)\n"
+    start_options = "Generate By Length (l)\nGenerate By Characters (c)\nMore Information (i)\nQuit (q)\n"
     
 
     print(title)
@@ -91,6 +91,9 @@ def main():
                 else:
                     print("Not a valid option, returning to menu.")
                     break
+        elif choice == 'i':
+            print("Generate by Length: \nAllows you to choose the length you would like your password to be. It will then provide a password with an equal number of special characters, numbers, and upper and lowercase letters. If the password is not divisible by 4, extra uppercase letters will be added.\n")
+            print("Generate by Characters: \nAllows you to choose how many of each character type you would like in your password.\n")
         else:
             print(f"{choice} is not a valid input, please enter a valid input.")
 
